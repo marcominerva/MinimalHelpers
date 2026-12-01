@@ -39,6 +39,9 @@ jobs:
       id: nbgv
       with:        
         path: ${{ env.PROJECT_NAME }}
+
+    - name: Package
+      run: dotnet pack -c Release -o . '${{ env.PROJECT_NAME }}/${{ env.PROJECT_FILE }}'
         
     - name: NuGet login (OIDC → temp API key)
       uses: NuGet/login@v1
