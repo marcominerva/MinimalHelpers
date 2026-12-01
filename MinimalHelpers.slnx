@@ -7,9 +7,6 @@
     <File Path="src/Directory.Build.props" />
   </Folder>
   <Folder Name="/src/" />
-  <Folder Name="/src/OpenApi/">
-    <Project Path="src/MinimalHelpers.OpenApi/MinimalHelpers.OpenApi.csproj" />
-  </Folder>
   <Folder Name="/src/Routing/">
     <Project Path="src/MinimalHelpers.Routing.Analyzers/MinimalHelpers.Routing.Analyzers.csproj" />
     <Project Path="src/MinimalHelpers.Routing/MinimalHelpers.Routing.csproj" />
