@@ -7,10 +7,10 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
-		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.9" />
-		<PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.2.2" />
-		<PackageReference Include="TinyHelpers.AspNetCore" Version="4.2.16" />
+		<PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
+		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0" />
+		<PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="11.0.1" />
+		<PackageReference Include="TinyHelpers.AspNetCore" Version="4.2.19" />
 	</ItemGroup>
 
 	<ItemGroup>
